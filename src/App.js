@@ -1,14 +1,29 @@
-
+import React from 'react';
 import './App.css';
 import Row from './Row';
 import requests from './requests';
+import Banner from './Banner';
+import Nav from './Nav';
+
 
 function App() {
   return (
     <div className="App">
-      <h1>Whats ap mga walang bitaw</h1>
-      <Row title="Netflix Originals" fetchUrl={requests.fetchNetflixOriginals} />
-      <Row title="Trending Now" fetchUrl={requests.fetchTrending} />
+
+      
+      <Nav />
+      <Banner />
+      <div className="palambing">
+        <h1>PALAMBING PLEASE??</h1>
+      </div>
+     
+      <Row 
+      title="NETFLIX ORIGINALS" 
+      fetchUrl={requests.fetchNetflixOriginals} 
+      isLargeRow = {true}
+      />
+      
+      <Row title="Trending To Guys!!" fetchUrl={requests.fetchTrending} />
       <Row title="Top Rated" fetchUrl={requests.fetchTopRated} />
       <Row title="Action Movies" fetchUrl={requests.fetchActionMovies} />
       <Row title="Comedy Movies" fetchUrl={requests.fetchComedyMovies} />
